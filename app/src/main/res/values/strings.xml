@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Álcool ou Gasolina estendido</string>
+    <string name="Permission_Granted">Permissão concedida</string>
+    <string name="Gas_Station">Posto de Gasolina</string>
+    <string name="Station_Name">Nome do posto: %1$s</string>
+    <string name="Gas">Gasolina: %1$s</string>
+    <string name="Gas_Price">Preço da Gasolina</string>
+    <string name="Alcohol">Álcool: %1$s</string>
+    <string name="Alcohol_Price">Preço do Álcool</string>
+    <string name="Best">Melhor: %1$s</string>
+    <string name="Save">Salvar</string>
+    <string name="Lists">Listas</string>
+    <string name="Details">Detalhes</string>
+    <string name="Edit">Editar</string>
+    <string name="Exclude">Excluir</string>
+    <string name="Best_Fuel">Melhor combustível: %1$s</string>
+    <string name="See_at_the_Map">Ver no mapa</string>
+    <string name="Station">Posto</string>
+    <string name="Add_Post">Cadastrar Posto</string>
+    <string name="Stations_List">Lista de postos</string>
+    <string name="Return">Retornar</string>
+    <string name="name">nome</string>
+    <string name="Station_not_finded">Posto não encontrado</string>
+
+</resources>

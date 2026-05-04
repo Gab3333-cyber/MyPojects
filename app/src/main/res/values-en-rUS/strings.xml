@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Alcohol or Gas extended</string>
+    <string name="Permission_Granted">Permission Granted</string>
+    <string name="Gas_Station">Gas Station</string>
+    <string name="Station_Name">Station Name: </string>
+    <string name="Gas">Gas: %1$.2f</string>
+    <string name="Gas_Price">Gas Price:</string>
+    <string name="Alcohol">Alcohol: %1$.2f</string>
+    <string name="Alcohol_Price">Alcohol :</string>
+    <string name="Best">Best: %s</string>
+    <string name="Save">Save</string>
+    <string name="Lists">Lists</string>
+    <string name="Details">Details</string>
+    <string name="Edit">Edit</string>
+    <string name="Exclude">Exclude</string>
+    <string name="Best_Fuel">Best Fuel: %s</string>
+    <string name="See_at_the_Map">See at the Map</string>
+    <string name="Station">Station: %s</string>
+    <string name="Add_Post">Add Post</string>
+    <string name="Stations_List">List of Stations</string>
+    <string name="Return">Return</string>
+    <string name="name">name</string>
+    <string name="Station_not_finded">Station not found</string>
+</resources>
